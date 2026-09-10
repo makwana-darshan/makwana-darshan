@@ -31,6 +31,6 @@ I build secure, scalable, and high-performance backend systems using modern Java
  Tech: Spring Boot, MySQL, REST API
 
    📫 Connect With Me
-🌐 Portfolio: https://darshan-makwana.netlify.app/
+🌐 Portfolio: https://makwana-darshan.github.io/Portfolio/
 💼 LinkedIn: https://linkedin.com/in/darshan-makwana-dev
 📧 Email: makwanadarshan901@gmail.com
